@@ -127,16 +127,6 @@ Building intelligent systems, experimenting with Large Language Models, and turn
 
 ---
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/Kaviarasi18/Kaviarasi18/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
